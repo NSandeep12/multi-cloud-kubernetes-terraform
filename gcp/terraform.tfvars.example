@@ -1,0 +1,28 @@
+project_id  = "my-gcp-project-id"
+environment = "dev"
+region      = "us-central1"
+
+vpc_cidr = "10.0.0.0/16"
+
+public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24", "10.0.3.0/24"]
+private_subnet_cidrs = ["10.0.101.0/24", "10.0.102.0/24", "10.0.103.0/24"]
+
+zones = ["us-central1-a", "us-central1-b", "us-central1-c"]
+
+pods_cidr     = "10.10.0.0/16"
+services_cidr = "10.20.0.0/16"
+
+single_nat_gateway      = true
+flow_log_retention_days = 14
+
+cluster_name       = "my-app"
+kubernetes_version = "1.29"
+node_machine_type  = "e2-standard-2"
+node_desired_count = 1
+node_min_count     = 1
+node_max_count     = 3
+
+labels = {
+  project = "my-app"
+  team    = "platform"
+}
